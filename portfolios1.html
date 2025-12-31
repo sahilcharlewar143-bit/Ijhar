@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultra Advanced Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{
+  scroll-behavior:smooth;
+}
+.hero{
+  background: linear-gradient(120deg,#ff416c,#ff4b2b);
+  color:white;
+}
+.gradient-blue{
+  background: linear-gradient(120deg,#2193b0,#6dd5ed);
+  color:white;
+}
+.gradient-purple{
+  background: linear-gradient(120deg,#7f00ff,#e100ff);
+  color:white;
+}
+.gradient-green{
+  background: linear-gradient(120deg,#11998e,#38ef7d);
+  color:white;
+}
+.section-title{
+  font-weight:900;
+  letter-spacing:1px;
+}
+.card-adv:hover{
+  transform: translateY(-12px) scale(1.03);
+  transition:0.4s;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-lg">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-warning" href="#">UltraPortfolio</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero text-center p-5" style="margin-top:56px;">
+  <div class="container">
+    <h1 class="display-2 fw-bold">I’m Sahil</h1>
+    <p class="fs-3">Creative Web Developer & Power BI Learner</p>
+    <p class="lead fs-5">
+      I build colourful, modern and professional websites using HTML, CSS & Bootstrap
+    </p>
+    <button class="btn btn-warning btn-lg mt-3">Explore My Work</button>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="p-5 bg-light">
+  <div class="container">
+    <h2 class="text-center section-title text-danger">About Me</h2>
+    <p class="fs-5 mt-4 text-center">
+      I am a passionate and dedicated learner with strong interest in Web Development,
+      Bootstrap UI design and Data Visualization using Power BI. I enjoy creating
+      modern, colourful and responsive websites that provide an excellent user experience.
+    </p>
+    <p class="fs-5 text-center">
+      I strongly believe in continuous learning and practical implementation.
+      My focus is not only on writing code but also on building clean, attractive
+      and professional user interfaces. My long-term goal is to become a skilled
+      developer who can work on real-world projects.
+    </p>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="p-5 gradient-blue">
+  <div class="container">
+    <h2 class="text-center section-title">Skills</h2>
+    <p class="fs-5 text-center mt-3">
+      I have developed a strong foundation in both technical and creative skills.
+    </p>
+
+    <div class="row text-center mt-4">
+      <div class="col-md-3 mb-4">
+        <div class="card p-4 shadow card-adv">
+          <i class="bi bi-filetype-html fs-1 text-danger"></i>
+          <h5 class="mt-2">HTML5</h5>
+          <p>Creating structured and semantic web pages</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div class="card p-4 shadow card-adv">
+          <i class="bi bi-filetype-css fs-1 text-primary"></i>
+          <h5 class="mt-2">CSS3</h5>
+          <p>Designing layouts, colors and animations</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div class="card p-4 shadow card-adv">
+          <i class="bi bi-bootstrap fs-1 text-purple"></i>
+          <h5 class="mt-2">Bootstrap</h5>
+          <p>Responsive and mobile-friendly designs</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div class="card p-4 shadow card-adv">
+          <i class="bi bi-bar-chart-line fs-1 text-success"></i>
+          <h5 class="mt-2">Power BI</h5>
+          <p>Interactive dashboards and data analysis</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="p-5 bg-light">
+  <div class="container">
+    <h2 class="text-center section-title text-success">Experience</h2>
+    <p class="fs-5 text-center mt-4">
+      I have gained hands-on experience through college projects, practical assignments
+      and self-practice. During my learning journey, I worked on multiple web pages
+      and dashboards that helped me understand real-world development.
+    </p>
+    <ul class="list-group list-group-flush fs-5 mt-4">
+      <li class="list-group-item">Developed responsive websites using HTML, CSS & Bootstrap</li>
+      <li class="list-group-item">Created Power BI dashboards for sales and performance analysis</li>
+      <li class="list-group-item">Improved UI design and fixed layout issues</li>
+      <li class="list-group-item">Worked on form validation and navigation structures</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="p-5 gradient-green">
+  <div class="container">
+    <h2 class="text-center section-title">Projects</h2>
+    <p class="fs-5 text-center mt-3">
+      Below are some of the key projects that reflect my technical and creative abilities.
+    </p>
+
+    <div class="row mt-4">
+      <div class="col-md-4 mb-4">
+        <div class="card shadow card-adv">
+          <div class="card-body">
+            <h5>Portfolio Website</h5>
+            <p>
+              A personal portfolio website created using HTML, CSS and Bootstrap.
+              It is fully responsive, colourful and professional.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card shadow card-adv">
+          <div class="card-body">
+            <h5>Restaurant Website</h5>
+            <p>
+              A modern restaurant website displaying menu, services and contact form
+              with creative UI design.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card shadow card-adv">
+          <div class="card-body">
+            <h5>Power BI Dashboard</h5>
+            <p>
+              An interactive dashboard created using Power BI to analyze sales data
+              using charts, cards and slicers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="p-5 bg-black text-white">
+  <div class="container">
+    <h2 class="text-center section-title text-warning">Contact Me</h2>
+    <p class="fs-5 text-center mt-3">
+      If you are interested in projects, internships or collaborations,
+      feel free to contact me. I am always open to learning and growth opportunities.
+    </p>
+
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-6">
+        <form>
+          <input type="text" class="form-control mb-3" placeholder="Your Name">
+          <input type="email" class="form-control mb-3" placeholder="Your Email">
+          <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+          <button class="btn btn-warning w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white text-center p-3">
+  <p class="mb-0">© 2025 Sahil | Ultra Advanced Gradient Portfolio Website</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
